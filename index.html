@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños Mamá</title>
+    <link rel="stylesheet" href="#styles">
+</head>
+<body>
+    <div class="container">
+        <div class="background-hearts"></div>
+        
+        <header class="header">
+            <h1 class="title">Para la Mujer Más Especial del Mundo</h1>
+            <div class="subtitle">Mi Querida Mamá ❤️</div>
+        </header>
+
+        <main class="letter-content">
+            <div class="letter-paper">
+                <div class="letter-header">
+                    <div class="date">Hoy, en tu día especial</div>
+                    <div class="greeting">Querida Mamá,</div>
+                </div>
+
+                <div class="letter-body">
+                    <p class="paragraph fade-in">
+                        En este día tan especial, quiero que sepas que <strong>no existen palabras suficientes</strong> para expresar todo el amor y gratitud que siento por ti. Eres la luz que ilumina mi camino y el corazón que late junto al mío.
+                    </p>
+
+                    <p class="paragraph fade-in">
+                        <strong>Me siento inmensamente feliz de ser tu hijo.</strong> Cada día agradezco a Dios por haberme dado la bendición de tenerte como madre. Tu amor incondicional, tu sabiduría y tu fortaleza han sido los pilares que me han sostenido en cada momento de mi vida.
+                    </p>
+
+                    <p class="paragraph fade-in">
+                        Recuerdo tus abrazos que curaban cualquier herida, tus palabras de aliento que me daban valor para seguir adelante, y aunque aveces no lo diga o no lo demuestre, te amo con todo mi corazón. <strong>Eres mi héroe sin capa, mi ejemplo a seguir.</strong>
+                    </p>
+
+                    <p class="paragraph fade-in">
+                        Por cada sacrificio que hiciste por mí, por cada noche en vela cuidándome, por cada sueño tuyo que pusiste en pausa para ayudarme a alcanzar los míos... <strong>GRACIAS, MAMÁ.</strong> Tu amor ha sido el regalo más grande de mi vida.
+                    </p>
+
+                    <p class="paragraph fade-in">
+                        En tu cumpleaños, mi deseo es que la vida te devuelva toda la felicidad que has sembrado en mi corazón y en el de tantas personas que te conocen. Mereces todas las sonrisas del mundo y más.
+                    </p>
+
+                    <div class="closing fade-in">
+                        <p class="love-message">Te amo con todo mi corazón, mamá.</p>
+                        <p class="signature">Con amor infinito,<br><strong>Tu hijo que te adora</strong></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="interactive-section">
+                <button class="heart-button" id="heartBtn">
+                    <span class="heart">💖</span>
+                    <span class="text">Haz clic para enviar amor</span>
+                </button>
+                <div class="floating-hearts" id="floatingHearts"></div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="birthday-message">
+                <h2>¡FELIZ CUMPLEAÑOS!</h2>
+                <div class="candles">🕯️🕯️🕯️🎂🕯️🕯️🕯️</div>
+            </div>
+        </footer>
+    </div>
+
+    <style id="styles">
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            line-height: 1.6;
+            background: linear-gradient(135deg, #ffeef8 0%, #f8e8ff 50%, #e8f8ff 100%);
+            min-height: 100vh;
+            color: #2c2c2c;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .background-hearts {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .background-hearts::before {
+            content: '💕 💖 💗 ❤️ 💝 🌹';
+            position: absolute;
+            top: 10%;
+            left: 10%;
+            font-size: 20px;
+            opacity: 0.1;
+            animation: float 20s infinite linear;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(100vh) rotate(0deg); }
+            100% { transform: translateY(-100px) rotate(360deg); }
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            animation: slideDown 1s ease-out;
+        }
+
+        .title {
+            font-size: 2.5em;
+            color: #d63384;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .subtitle {
+            font-size: 1.3em;
+            color: #6f42c1;
+            font-style: italic;
+        }
+
+        .letter-content {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            overflow: hidden;
+            margin-bottom: 30px;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 182, 193, 0.3);
+        }
+
+        .letter-paper {
+            padding: 40px;
+            background: linear-gradient(45deg, rgba(255,182,193,0.05) 25%, transparent 25%),
+                        linear-gradient(-45deg, rgba(255,182,193,0.05) 25%, transparent 25%),
+                        linear-gradient(45deg, transparent 75%, rgba(255,182,193,0.05) 75%),
+                        linear-gradient(-45deg, transparent 75%, rgba(255,182,193,0.05) 75%);
+            background-size: 30px 30px;
+        }
+
+        .letter-header {
+            text-align: right;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #f8d7da;
+            padding-bottom: 20px;
+        }
+
+        .date {
+            color: #6c757d;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+
+        .greeting {
+            font-size: 1.4em;
+            color: #d63384;
+            font-weight: bold;
+        }
+
+        .paragraph {
+            margin-bottom: 20px;
+            font-size: 1.1em;
+            text-align: justify;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        .paragraph:nth-child(1) { animation-delay: 0.2s; }
+        .paragraph:nth-child(2) { animation-delay: 0.4s; }
+        .paragraph:nth-child(3) { animation-delay: 0.6s; }
+        .paragraph:nth-child(4) { animation-delay: 0.8s; }
+        .paragraph:nth-child(5) { animation-delay: 1.0s; }
+
+        .closing {
+            margin-top: 40px;
+            text-align: center;
+            border-top: 2px solid #f8d7da;
+            padding-top: 30px;
+        }
+
+        .love-message {
+            font-size: 1.5em;
+            color: #d63384;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+
+        .signature {
+            font-size: 1.2em;
+            color: #495057;
+            font-style: italic;
+        }
+
+        .interactive-section {
+            text-align: center;
+            margin: 30px 0;
+            position: relative;
+        }
+
+        .heart-button {
+            background: linear-gradient(45deg, #ff6b9d, #d63384);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-size: 1.1em;
+            cursor: pointer;
+            box-shadow: 0 8px 25px rgba(214, 51, 132, 0.3);
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 0 auto;
+        }
+
+        .heart-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(214, 51, 132, 0.4);
+            background: linear-gradient(45deg, #ff5b8a, #c23366);
+        }
+
+        .heart-button .heart {
+            font-size: 1.3em;
+            animation: heartBeat 1.5s infinite;
+        }
+
+        .floating-hearts {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            pointer-events: none;
+        }
+
+        .floating-heart {
+            position: absolute;
+            font-size: 2em;
+            color: #ff6b9d;
+            animation: floatUp 3s ease-out forwards;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .birthday-message h2 {
+            font-size: 2.2em;
+            color: #d63384;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            animation: bounce 2s infinite;
+        }
+
+        .candles {
+            font-size: 2em;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes slideDown {
+            from { transform: translateY(-50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes fadeInUp {
+            from { 
+                opacity: 0; 
+                transform: translateY(30px); 
+            }
+            to { 
+                opacity: 1; 
+                transform: translateY(0); 
+            }
+        }
+
+        @keyframes heartBeat {
+            0%, 50%, 100% { transform: scale(1); }
+            25%, 75% { transform: scale(1.1); }
+        }
+
+        @keyframes floatUp {
+            0% {
+                opacity: 1;
+                transform: translateY(0) scale(0.5);
+            }
+            50% {
+                opacity: 0.8;
+                transform: translateY(-100px) scale(1);
+            }
+            100% {
+                opacity: 0;
+                transform: translateY(-200px) scale(0.3);
+            }
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #ffd700; }
+            to { text-shadow: 0 0 20px #ffd700, 0 0 30px #ffd700; }
+        }
+
+        .fade-in {
+            opacity: 0;
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            .title {
+                font-size: 2em;
+            }
+            
+            .letter-paper {
+                padding: 25px;
+            }
+            
+            .paragraph {
+                font-size: 1em;
+            }
+        }
+    </style>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const heartBtn = document.getElementById('heartBtn');
+            const floatingHeartsContainer = document.getElementById('floatingHearts');
+            
+            // Función para crear corazones flotantes
+            function createFloatingHeart() {
+                const hearts = ['💖', '💕', '💗', '❤️', '💝', '🌹'];
+                const heart = document.createElement('div');
+                heart.className = 'floating-heart';
+                heart.textContent = hearts[Math.floor(Math.random() * hearts.length)];
+                
+                // Posición aleatoria horizontal
+                const randomX = (Math.random() - 0.5) * 200;
+                heart.style.left = randomX + 'px';
+                
+                floatingHeartsContainer.appendChild(heart);
+                
+                // Remover el corazón después de la animación
+                setTimeout(() => {
+                    if (heart.parentNode) {
+                        heart.parentNode.removeChild(heart);
+                    }
+                }, 3000);
+            }
+            
+            // Event listener para el botón
+            heartBtn.addEventListener('click', function() {
+                // Crear múltiples corazones
+                for (let i = 0; i < 5; i++) {
+                    setTimeout(() => createFloatingHeart(), i * 100);
+                }
+                
+                // Efecto de vibración en el botón
+                this.style.animation = 'none';
+                setTimeout(() => {
+                    this.style.animation = '';
+                }, 10);
+            });
+            
+            // Crear corazones automáticamente cada cierto tiempo
+            setInterval(createFloatingHeart, 3000);
+            
+            // Efecto de escritura para el título
+            const title = document.querySelector('.title');
+            const originalText = title.textContent;
+            title.textContent = '';
+            
+            let i = 0;
+            const typeWriter = () => {
+                if (i < originalText.length) {
+                    title.textContent += originalText.charAt(i);
+                    i++;
+                    setTimeout(typeWriter, 100);
+                }
+            };
+            
+            setTimeout(typeWriter, 500);
+            
+            // Efecto de partículas de corazones en el fondo
+            function createBackgroundHeart() {
+                const heart = document.createElement('div');
+                heart.innerHTML = '💕';
+                heart.style.cssText = `
+                    position: fixed;
+                    left: ${Math.random() * 100}vw;
+                    top: 100vh;
+                    font-size: ${Math.random() * 20 + 10}px;
+                    opacity: ${Math.random() * 0.3 + 0.1};
+                    pointer-events: none;
+                    z-index: -1;
+                    animation: float ${Math.random() * 10 + 15}s linear infinite;
+                `;
+                
+                document.body.appendChild(heart);
+                
+                setTimeout(() => {
+                    if (heart.parentNode) {
+                        heart.parentNode.removeChild(heart);
+                    }
+                }, 25000);
+            }
+            
+            // Crear corazones de fondo periódicamente
+            setInterval(createBackgroundHeart, 2000);
+        });
+    </script>
+</body>
+</html>
